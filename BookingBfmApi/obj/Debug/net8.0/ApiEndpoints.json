@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "BookingBfmApi.Controllers.BookingController",
+    "Method": "BookFlight",
+    "RelativePath": "api/Booking/book",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
